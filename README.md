@@ -42,14 +42,6 @@ $$Hackathons$$
 
 ---
 
-###  GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=martim-silva07&show_icons=true&theme=dark&include_all_commits=true" alt="Martim's GitHub Stats" />
-</p>
-
----
-
 ###  Connect with Me
 
 * 🌐 **LinkedIn:** [linkedin.com/in/martim-da-silva-6704ba3b3](https://www.linkedin.com/in/martim-da-silva-6704ba3b3/)
