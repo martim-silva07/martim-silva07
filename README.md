@@ -62,7 +62,7 @@ $$Hackathons$$
 ---
 
 <p align="center">
-  <img src="https://play.pokemonshowdown.com/sprites/ani/arctovish.gif" alt="Arctovish" />
+  <img src="https://play.pokemonshowdown.com/sprites/ani/goodra.gif" alt="Goodra" />
 </p>
 
 ---
