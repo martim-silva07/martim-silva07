@@ -54,7 +54,7 @@ $$Hackathons$$
 ---
 
 <p align="center">
-  <img src="https://play.pokemonshowdown.com/sprites/ani/goodra.gif" alt="Goodra" />
+  <img src="https://play.pokemonshowdown.com/sprites/ani/roaringmoon.gif" alt="Roaring Moon" />
 </p>
 
 
